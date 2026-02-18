@@ -1,0 +1,102 @@
+body {
+    background-color: #4D83AA;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 800px;
+    margin: 30px auto;
+    background-color: #f2f2f2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.header {
+    background-color: #E2D800;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h1 {
+    color: #032152;
+    margin: 0;
+}
+
+.content {
+    display: flex;
+}
+
+.sidebar {
+    width: 300px;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #032152;
+    margin-bottom: 5px;
+}
+
+.dotted {
+    border: none;
+    border-top: 2px dotted #032152;
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar li {
+    margin-bottom: 5px;
+    color: #032152;
+}
+
+.sidebar input {
+    padding: 5px;
+    width: 150px;
+}
+
+.sidebar button {
+    padding: 5px 10px;
+}
+
+.main {
+    width: 500px;
+    padding: 20px;
+}
+
+.main h2 {
+    color: #032152;
+}
+
+.table-box {
+    background-color: #9CBCD0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+thead {
+    background-color: #7faac2;
+    color: #032152;
+}
+
+th, td {
+    padding: 10px;
+}
+
+.table-footer {
+    background-color: #dbe7ef;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-size: 14px;
+}
