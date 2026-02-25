@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz (Tugas Week 3)</title>
+</head>
+<body>
+    <button id="klikButton">Click me!</button>
+    <p id="Display"></p>
+    <p>Click the button to see the counter increase.</p>
+    <p>Close the browser tab (or window), and try again, and the counter is reset.</p>
+
+    <script>
+        let count = 0;
+        const button = document.getElementById('klikButton');
+        const display = document.getElementById('Display');
+        button.addEventListener('click', function() {
+            count++;
+            display.innerHTML = `You have clicked the button ${count} time(s) in this session.`;
+        });
+    </script>
+
+</body>
+</html>

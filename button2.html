@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter Permanent Storage</title>
+</head>
+<body>
+    <button id="tombolKlik">Click me!</button>
+    <div id="tampilan"></div>
+    <p>Click the button to see the counter increase.</p>
+    <p>Close the browser tab (or window), and try again, and the counter is not reset.</p>
+
+    <script>
+        let jumlahKlik = localStorage.getItem('hitungPermanen') || 0;
+        const tombol = document.getElementById('tombolKlik');
+        const layar = document.getElementById('tampilan');
+        function tampilkanData() {
+            if (jumlahKlik > 0) {
+                layar.innerHTML = "<h4>You have clicked the button " + jumlahKlik + " time(s) in this session.</h4>";
+            }
+        }
+        tampilkanData();
+        tombol.onclick = function() {
+            jumlahKlik = Number(jumlahKlik) + 1;
+            localStorage.setItem('hitungPermanen', jumlahKlik);
+            tampilkanData();
+        };
+    </script>
+
+</body>
+</html>
