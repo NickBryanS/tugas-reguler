@@ -1,0 +1,43 @@
+/* Styling dasar tabel */
+table {
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+td {
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+}
+
+/* Efek Hover per sel */
+
+/* Baris 1: Merah */
+tr:nth-child(1) td:hover {
+    background-color: red;
+    color: white;
+}
+
+/* Baris 2: Jingga (Orange) */
+tr:nth-child(2) td:hover {
+    background-color: orange;
+}
+
+/* Baris 3: Kuning */
+tr:nth-child(3) td:hover {
+    background-color: yellow;
+}
+
+/* Baris 4: Hijau */
+tr:nth-child(4) td:hover {
+    background-color: green;
+    color: white;
+}
+
+/* Baris 5: Biru */
+tr:nth-child(5) td:hover {
+    background-color: blue;
+    color: white;
+}
